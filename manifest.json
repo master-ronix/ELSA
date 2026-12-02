@@ -1,0 +1,33 @@
+{
+  "name": "elsa",
+  "version": "1.0.0",
+  "description": "Sticky roles: a member's roles are stored on leave and restored on rejoin, with a conflict strategy.",
+  "tier": "marketplace",
+  "visibility": "public",
+  "marketplaceCategory": "utility",
+  "intents": ["GuildMembers"],
+  "partials": [],
+  "commands": [
+    { "name": "elsa-status", "description": "Show this server's sticky-role configuration", "guildOnly": true, "ephemeral": true },
+    { "name": "elsa-config", "description": "Set the log channel, conflict strategy and ignored roles", "guildOnly": true, "ephemeral": true },
+    { "name": "elsa-restore", "description": "Restore a member's stored roles now", "guildOnly": true, "ephemeral": true }
+  ],
+  "events": ["guildMemberAdd", "guildMemberRemove"],
+  "repositories": ["StoredRoleRepository"],
+  "jobs": [],
+  "tasks": [],
+  "routes": [],
+  "middleware": [],
+  "components": [],
+  "migrations": ["001_elsa_stored_roles"],
+  "locales": ["en-US"],
+  "config": {
+    "conflictStrategy": "merge",
+    "logChannelId": null,
+    "ignoredRoleIds": [],
+    "maxAttempts": 5,
+    "baseDelayMs": 3000
+  },
+  "eventsCatalog": [],
+  "render": { "contract": "blocks" }
+}
