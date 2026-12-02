@@ -1,6 +1,6 @@
 import { defineCommand } from '@quixotic_mnemonics/swastik';
 
-export const elsarestoreCommand = defineCommand({
+export const elsaRestoreCommand = defineCommand({
   name: 'elsa-restore',
   description: 'elsa-restore',
   pages: ['elsa-restore'],

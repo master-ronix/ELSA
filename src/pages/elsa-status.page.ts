@@ -1,7 +1,7 @@
 import { definePage } from '@quixotic_mnemonics/swastik';
 
 /** The `/elsa-status` surface. Command data is drawn by the renderer; this page is the fallback surface. */
-export const elsastatusPage = definePage({
+export const elsaStatusPage = definePage({
   id: 'elsa-status',
   render: async () => ({
     title: 'ELSA — status',

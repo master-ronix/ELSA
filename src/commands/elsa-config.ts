@@ -1,6 +1,6 @@
 import { defineCommand } from '@quixotic_mnemonics/swastik';
 
-export const elsaconfigCommand = defineCommand({
+export const elsaConfigCommand = defineCommand({
   name: 'elsa-config',
   description: 'elsa-config',
   pages: ['elsa-config'],

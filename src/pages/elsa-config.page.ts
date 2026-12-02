@@ -1,7 +1,7 @@
 import { definePage } from '@quixotic_mnemonics/swastik';
 
 /** The `/elsa-config` surface. Command data is drawn by the renderer; this page is the fallback surface. */
-export const elsaconfigPage = definePage({
+export const elsaConfigPage = definePage({
   id: 'elsa-config',
   render: async () => ({
     title: 'ELSA — config',

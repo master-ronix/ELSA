@@ -11,7 +11,7 @@ import { elsaRestoreCommand } from './commands/elsa-restore.js';
 import { elsaStatusPage } from './pages/elsa-status.page.js';
 import { elsaConfigPage } from './pages/elsa-config.page.js';
 import { elsaRestorePage } from './pages/elsa-restore.page.js';
-import manifestJson from '../manifest.json' with { type: 'json' };
+import manifestJson from './manifest.generated.js';
 
 export interface ElsaModule extends SwastikModule {
   readonly commands: readonly CommandDeclaration[];

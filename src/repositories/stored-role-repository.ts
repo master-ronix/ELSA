@@ -10,7 +10,7 @@ export interface SqlQuery {
   where(column: string, value: unknown): SqlQuery;
   andWhere(column: string, value: unknown): SqlQuery;
   select(columns: readonly string[]): Promise<readonly unknown[]>;
-  insert(row: Record<string, unknown>): Promise<unknown>;
+  insert(row: Record<string, unknown> | readonly Record<string, unknown>[]): Promise<unknown>;
   del(): Promise<number>;
 }
 
