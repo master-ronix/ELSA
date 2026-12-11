@@ -1,6 +1,6 @@
 {
   "name": "@quixotic_mnemonics/module-elsa",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Sticky roles: stored on leave, restored on rejoin, with a real conflict strategy.",
   "license": "MIT",
   "private": false,
