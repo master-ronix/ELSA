@@ -1,6 +1,6 @@
 {
   "name": "elsa",
-  "version": "1.1.3",
+  "version": "1.2.0",
   "description": "Sticky roles: a member's roles are stored on leave and restored on rejoin, with a conflict strategy.",
   "tier": "marketplace",
   "devUsername": "master-ronix",
